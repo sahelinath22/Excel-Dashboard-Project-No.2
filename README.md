@@ -1,83 +1,88 @@
-Project Title
 
-🏥 Hospital Emergency Room Data Dashboard (Excel Project)
-📁 Project Overview
+# 🏥 Hospital Emergency Room Data Dashboard (Excel Project) 
 
-This project represents my analysis of Hospital Emergency Room (ER) Data Records using Microsoft Excel.
-The goal was to design an interactive dashboard that presents meaningful insights about emergency room operations — including patient flow, waiting times, and treatment outcomes — by utilizing Pivot Tables, Pivot Charts, and Excel’s visualization tools.
 
-🧠 Objective
+📁 **Project Overview**
+
+This project represents my analysis of Hospital Emergency Room (ER) Data Records using Microsoft Excel. The goal was to design an interactive dashboard that presents meaningful insights about emergency room operations — including patient flow, waiting times, and treatment outcomes — by utilizing Pivot Tables, Pivot Charts, and Excel’s visualization tools.
+
+🧠 **Objectives:**
 
 The primary objectives of this project were to:
 
-Analyze emergency room data to identify operational performance trends.
+1. Analyze emergency room data to identify operational performance trends.
 
-Evaluate patient visits, waiting times, treatment categories, and admission patterns.
+2. Evaluate patient visits, waiting times, treatment categories, and admission patterns.
 
-Build an interactive Excel dashboard to visualize key metrics clearly and effectively.
+3. Build an interactive Excel dashboard to visualize key metrics clearly and effectively.
 
-⚙️ Tools & Techniques Used
 
-Microsoft Excel
+⚙️ **Tools & Techniques Used**
 
-Pivot Tables
+✅Microsoft Excel
 
-Pivot Charts
+✅Pivot Tables
 
-Slicers & Filters
+✅Pivot Charts
 
-Data Cleaning & Transformation
+✅Slicers & Filters
 
-Conditional Formatting
+✅Data Cleaning & Transformation
 
-Dashboard Design & Visualization
+✅Conditional Formatting
 
-📊 Key Insights
+✅Dashboard Design & Visualization
+
+
+📊 **Key Insights**
+
 
 From this dashboard, several valuable insights were identified:
 
-Distribution of patients by department, age group, and gender.
 
-Analysis of average waiting times and treatment durations.
+1. Distribution of patients by department, age group, and gender.
 
-Identification of peak hours and busiest days in the emergency room.
+2. Analysis of average waiting times and treatment durations.
 
-Insights into admission vs discharge rates.
+3. Identification of peak hours and busiest days in the emergency room.
 
-Interactive slicers allow dynamic filtering by date, department, and severity level.
+4. Insights into admission vs discharge rates.
 
-🖼️ Dashboard Preview
+5. Interactive slicers allow dynamic filtering by date, department, and severity level.
+
+🖼️ **Dashboard Preview**
 
 Above: Snapshot of the interactive Excel Dashboard displaying patient flow and key hospital metrics.
 
+📂 **Repository Contents**
 
-📂 Repository Contents
-File Name	Description
-Excel Dashboard Project 2 SAHELI NATH.xlsx	Main Excel file containing dataset, pivot tables, and the dashboard.
-dashboard.png	Image preview of the dashboard.
-README.md	Project documentation file.
-🧩 Skills Demonstrated
+ File Name Description Excel Dashboard Project 2 SAHELI NATH.xlsx Main Excel file containing dataset, pivot tables, and the dashboard. dashboard.png Image preview of the dashboard. README.md Project documentation file. 
+ 
+ 🧩 **Skills Demonstrated**
 
-Data Cleaning and Structuring
+1. Data Cleaning and Structuring
 
-Data Analysis using Pivot Tables
+2. Data Analysis using Pivot Tables
 
-Dashboard Design in Excel
+3. Dashboard Design in Excel
 
-Hospital Data Interpretation
+4. Hospital Data Interpretation
 
-Analytical Storytelling & Visualization
+5. Analytical Storytelling & Visualization
 
-🙌 Acknowledgment
 
-This project was created under the guidance of Satish Dhawale Sir, Founder of Skill Course, whose mentorship helped me understand and implement advanced Excel dashboard techniques.
+🙌 **Acknowledgment**
 
-👩‍💻 Author
+This project was created under the guidance of **Satish Dhawale** Sir, Founder of **Skill Course**, whose mentorship helped me understand and implement advanced Excel dashboard techniques.
 
-Saheli Nath
-Aspiring Data Analyst | Excel • Power BI • SQL • Python
-📍 India
+👩‍💻 **Author**
 
-🔗 https://www.linkedin.com/in/saheli-nath28/
- | Email - nathsaheli1999@gmail.com
+Saheli Nath Aspiring Data Analyst | Excel • Power BI • SQL • Python 📍 India
+
+🔗 **LinkedIn Profile:** https://www.linkedin.com/in/saheli-nath28/ 
+
+ **Email** - nathsaheli1999@gmail.com
+
+
+
 
