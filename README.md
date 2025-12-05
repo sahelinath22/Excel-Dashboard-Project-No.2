@@ -52,7 +52,7 @@ From this dashboard, several valuable insights were identified:
 
 🖼️ **Dashboard Preview**
 
-Above: Snapshot of the interactive Excel Dashboard displaying patient flow and key hospital metrics.
+<img src="https://github.com/sahelinath22/Hospital-Emergency-Room-Data-Records-Interactive-Dashboard-Project-2/blob/c8dfc8fc3b9df69bf8f93a48809693e4f904b21c/My%20Excel%20project%202.png" alt="Image Description" width="600">
 
 📂 **Repository Contents**
 
